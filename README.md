@@ -7,6 +7,12 @@
 
 *A 2D top-down wuxia roguelike. A young martial artist who lost his master wanders the jianghu with nothing but wind techniques, chasing the trail of his master's killer. A solo project made with AI assistance.*
 
+## 영상
+
+[![개발 영상 보기](https://img.youtube.com/vi/V1J77tEwVME/hqdefault.jpg)](https://youtu.be/V1J77tEwVME)
+
+[AI 게임 만들기 (무림행) — 유튜브에서 보기](https://youtu.be/V1J77tEwVME)
+
 ## 스크린샷
 
 | | |
